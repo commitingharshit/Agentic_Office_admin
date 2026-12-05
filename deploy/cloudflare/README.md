@@ -2,8 +2,8 @@
 
 | Name | Goes to on the host | Who |
 |---|---|---|
-| `api.agenticoffice.work` | API gate `127.0.0.1:8183` (`/v1/*`, `/healthz`, `/status`) | public |
-| `auth.agenticoffice.work` | Keycloak gate `127.0.0.1:8181` (`/realms/agentic-office/*`, `/resources/*`) | public |
+| `api.agenticoffice.work` | API gate `127.0.0.1:18183` (`/v1/*`, `/healthz`, `/status`) | public |
+| `auth.agenticoffice.work` | Keycloak gate `127.0.0.1:18181` (`/realms/agentic-office/*`, `/resources/*`) | public |
 | `admin.agenticoffice.work` | admin console `127.0.0.1:8791` | admins, through Cloudflare Access |
 | `langfuse.agenticoffice.work` | Langfuse web `100.95.14.113:3000`, its tailnet port (from `~/ao-langfuse`, not this repo) | team, through Cloudflare Access |
 

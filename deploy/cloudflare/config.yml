@@ -8,10 +8,10 @@ credentials-file: /etc/cloudflared/<TUNNEL_ID>.json
 ingress:
   # The API gate: /v1/* for the desktop app, /healthz, and the public status page at /status. /admin/* answers 404 there.
   - hostname: api.agenticoffice.work
-    service: http://127.0.0.1:8183
+    service: http://127.0.0.1:18183
   # The Keycloak gate: sign-in pages and tokens for the realm only; Keycloak's own administration answers 404 there.
   - hostname: auth.agenticoffice.work
-    service: http://127.0.0.1:8181
+    service: http://127.0.0.1:18181
   # The admin console. A Cloudflare Access application must cover this whole name before the DNS record is added (README step 4).
   - hostname: admin.agenticoffice.work
     service: http://127.0.0.1:8791
